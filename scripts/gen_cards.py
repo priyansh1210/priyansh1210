@@ -1,7 +1,6 @@
 """Generate themed SVG project cards + header for the GitHub profile README."""
 import math
 import sys
-sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -267,11 +266,6 @@ ng = "".join(
     f'<animate attributeName="stroke-opacity" values="1;0.35;1" dur="{2.5 + (k % 4) * 0.6:.1f}s" repeatCount="indefinite"/></circle>'
     for k, (x, y) in enumerate(nodes)
 )
-from textpath import text_path
-_nd, _nw = text_path("C:/Windows/Fonts/VIVALDII.TTF", "Priyansh Kabra", 132, 84, 238)
-NAME = (f'<defs><clipPath id="nc"><rect x="60" y="100" height="200" width="0">'
-        f'<animate attributeName="width" from="0" to="{_nw + 60:.0f}" begin="0.3s" dur="2.6s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.3 1"/>'
-        f'</rect></clipPath></defs><path d="{_nd}" fill="#ffffff" clip-path="url(#nc)"/>')
 header = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{HW}" height="{HH}" viewBox="0 0 {HW} {HH}" role="img" aria-label="Priyansh Kabra, Software Engineer">
 <defs>
   <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="0.55" stop-color="#151236"/><stop offset="1" stop-color="#2a1a5e"/></linearGradient>
@@ -285,9 +279,9 @@ header = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{HW}" height="{HH}" 
   <rect width="{HW}" height="{HH}" fill="url(#hg)"/>
   {eg}{ng}
 </g>
-<text x="90" y="118" font-family="{FONT}" font-size="22" font-weight="600" letter-spacing="5" fill="#a78bfa">SOFTWARE ENGINEER</text>
-{NAME}
-<text x="90" y="318" font-family="{FONT}" font-size="30" fill="#cbd5e1">Backend systems and applied AI  ·  Bengaluru, India</text>
+<text x="90" y="150" font-family="{FONT}" font-size="22" font-weight="600" letter-spacing="5" fill="#a78bfa">SOFTWARE ENGINEER</text>
+<text x="86" y="232" font-family="{FONT}" font-size="86" font-weight="700" fill="#ffffff">Priyansh Kabra</text>
+<text x="90" y="290" font-family="{FONT}" font-size="30" fill="#cbd5e1">Backend systems and applied AI  ·  Bengaluru, India</text>
 </svg>'''
 (OUT / "header.svg").write_text(header, encoding="utf-8")
 print("ok", sorted(p.name for p in OUT.iterdir()))
