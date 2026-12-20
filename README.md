@@ -7,11 +7,11 @@
   <a href="https://www.linkedin.com/in/priyansh-kabra"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
 </p>
 
-I build software end to end: the APIs, queues and databases underneath, the models and retrieval on top, and the deployment that puts it in front of people. Most of what's below runs live, and I'd rather ship something small and solid than demo something big and fragile.
-
-Previously at **[EthifyAI](https://github.com/ethifyai)** (2026), working on a retrieval system and its web app. Studying Computer Science (AI) at Manipal Institute of Technology, Bengaluru.
-
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg" />
+  <img src="assets/intro-dark.svg" width="100%" alt="I build software end to end: the APIs, queues and databases underneath, the models and retrieval on top, and the deployment that puts it in front of people. Most of what's below runs live. I'd rather ship something small and solid than demo something big and fragile. Previously at EthifyAI (2026), working on a retrieval system and its web app. Studying Computer Science (AI) at MIT Bengaluru." />
+</picture>
 
 ## Selected work
 
