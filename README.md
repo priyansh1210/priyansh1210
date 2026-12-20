@@ -26,11 +26,11 @@ Previously at **[EthifyAI](https://github.com/ethifyai)** (2026), working on a r
 </p>
 
 <p align="center">
-  <a href="https://github.com/priyansh1210/cursora-releases"><img src="assets/cursora.svg" width="49%" alt="Cursora: desktop application" /></a>
+  <a href="https://github.com/priyansh1210/cursora"><img src="assets/cursora.svg" width="49%" alt="Cursora: desktop application" /></a>
   <a href="https://github.com/priyansh1210/roleradar"><img src="assets/roleradar.svg" width="49%" alt="RoleRadar: labour market intelligence" /></a>
 </p>
 <p align="center">
-  <sub><b>Cursora</b> &nbsp;<a href="https://github.com/priyansh1210/cursora-releases/releases/latest">Download for Windows and Linux</a>
+  <sub><b>Cursora</b> &nbsp;<a href="https://github.com/priyansh1210/cursora">Source</a>
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <b>RoleRadar</b> &nbsp;<a href="https://roleradar-qepy.onrender.com/">Live demo</a> · <a href="https://github.com/priyansh1210/roleradar">Source</a></sub>
 </p>
