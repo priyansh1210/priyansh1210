@@ -75,12 +75,12 @@ Previously at **[EthifyAI](https://github.com/ethifyai)** (2026), working on a r
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=priyansh1210&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyansh1210&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=6d28d9&icon_color=7c3aed&rank_icon=github" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=priyansh1210&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github&hide=contribs" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyansh1210&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=6d28d9&icon_color=7c3aed&rank_icon=github&hide=contribs" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=priyansh1210&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&hide=jupyter%20notebook,html,css" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyansh1210&layout=compact&langs_count=8&hide_border=true&title_color=6d28d9&hide=jupyter%20notebook,html,css" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=priyansh1210&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&hide=html,css,jupyter%20notebook&cache_seconds=21600" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyansh1210&layout=compact&langs_count=8&hide_border=true&title_color=6d28d9&hide=html,css,jupyter%20notebook&cache_seconds=21600" alt="Top languages" />
   </picture>
 </p>
 
